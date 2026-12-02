@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+message Telemetria {
+    uint32 id = 1;
+    uint32 tempo_ms = 2;
+
+    // Pressure transducer
+    int32 pressao = 3;
+
+    // Thermocouples
+    int32 temperatura_1 = 4;
+    int32 temperatura_2 = 5;
+    int32 temperatura_3 = 6;
+
+    // Load cell
+    int32 peso = 7;
+
+    // Accelerometer
+    int32 accel_x = 8;
+    int32 accel_y = 9;
+    int32 accel_z = 10;
+
+    // Gyroscope
+    int32 gyro_x = 11;
+    int32 gyro_y = 12;
+    int32 gyro_z = 13;
+}
